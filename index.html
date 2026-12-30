@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#52c8ff"><meta name="apple-mobile-web-app-capable" content="yes">
+<title>Word Pop! 英文單字戳戳樂</title>
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="icon" href="assets/icon-192.png"><link rel="apple-touch-icon" href="assets/icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<h1 class="sr">英文單字戳戳樂</h1>
+<div id="world"><div id="loading">準備開園中…</div></div>
+<header>
+<div class="brand"><div class="logo" aria-label="Word Pop!"><span data-shadow="Word">Word</span> <span data-shadow="Pop!">Pop!</span></div>
+<button id="total" onclick="dashboard()" aria-label="查看總收集進度"></button></div>
+<div class="actions">
+<button onclick="book()" class="chip" aria-label="單字圖鑑"><i data-i="book-open"></i><span>單字圖鑑</span></button>
+<button onclick="guide()" class="chip" aria-label="語音導覽"><i data-i="headphones"></i><span>語音導覽</span></button>
+<button onclick="toggleSound()" id="sound" class="chip" aria-label="切換聲音"></button>
+<button onclick="settings()" class="chip" aria-label="設定"><i data-i="settings"></i></button>
+</div>
+</header>
+<div id="targets" aria-label="遊戲格子"></div>
+<button id="host" onclick="hostTalk()">點我聽玩法！</button>
+<footer>
+<button class="chip wide" id="home" onclick="game.home()"><i data-i="scan"></i><span>回到全景</span></button>
+<nav id="groups" aria-label="選擇單字組別"></nav>
+<button class="chip wide" id="random" onclick="randomPop()"><i data-i="dices"></i><span>隨機戳</span></button>
+</footer>
+<div id="notice" role="status" hidden></div>
+<section id="tour" hidden></section>
+<dialog id="modal" aria-labelledby="heading"></dialog>
+<div id="confetti"></div>
+</main>
+<script src="vendor/three.js"></script>
+<script src="assets/icons.js"></script>
+<script src="words.js"></script>
+<script src="software.js"></script>
+<script src="park.js"></script>
+<script src="app.js"></script>
+</body></html>
+
